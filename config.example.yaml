@@ -1,0 +1,11 @@
+# edgectl configuration example
+# Copy to ~/.edgectl/config.yaml
+
+default-output: table
+concurrency: 5
+timeout: 60s
+nodes:
+  - edge-node-1
+  - edge-node-2
+selectors:
+  region: us-west
